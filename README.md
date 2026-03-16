@@ -1,2 +1,2 @@
-# retro-tools
-I just upload fun retro looking programs that I made myself
+# mini-tools
+I just upload small fun looking programs that I made myself
